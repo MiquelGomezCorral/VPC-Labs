@@ -13,6 +13,7 @@ descriptionLong:
 technologies: [ai, huggingface, jupyter, latex, matplot, numpy, opencv, plotly, python, pytorch, sklearn]
 tags: [class]
 logo: readme-images/peackock_layer2_169.png
+gif: readme-images/Attention-layers.gif
 screenShoots:
   - readme-images/bus1_layer2_169.png
   - readme-images/peackock_layer2_169.png
@@ -25,6 +26,7 @@ screenShoots:
   - readme-images/volcano_reflection_layer_5_169.png
   - readme-images/volcano_reflection_layer_6_169.png
   - readme-images/zebra_back_layer_3_169.png
+  - readme-images/Attention-layers.gif
 date:
   en: Mar 2026
   es: Mar 2026

@@ -168,6 +168,7 @@ Proporcionado por la asignatura. Colocar los archivos `.npy` en los subdirectori
 ## Gallery
 
 <p align="center">
+  <img src="readme-images/Attention-layers.gif" alt="Attention layers" width="48%" />
   <img src="readme-images/bus1_layer2_169.png" alt="bus1 layer2" width="48%" />
   <img src="readme-images/peackock_layer2_169.png" alt="peackock layer2" width="48%" />
   <img src="readme-images/volcan_rollout_169.png" alt="volcan rollout" width="48%" />
